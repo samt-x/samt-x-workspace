@@ -141,7 +141,7 @@ med tilpasningene under.
    Sjekk også datoen for tokenene på `samt-x-bot` (fine-grained, i Bitwarden). Utløpet kan ikke leses fra API-et, så
    varsle Erik under 30 dager før datoen her. Ny token: oppdater datoen her.
    - `BUILD_REPORT_TOKEN`: Actions-secret i `samt-bu-docs`, Issues read/write på `solution-samt-bu-docs`. **Utløper 2027-10-25.**
-   - `DOCS_REBUILD_TOKEN`: **org-secret** i `samt-x`, delt med de 17 modulrepoene (content-legal fra 2026-11-13, samt-bu-governance, samt-bu-needs og content-insight fra 2026-11-15), Contents read/write på `samt-bu-docs`.
+   - `DOCS_REBUILD_TOKEN`: **org-secret** i `samt-x`, delt med de 18 modulrepoene (content-legal fra 2026-11-13, samt-bu-governance, samt-bu-needs og content-insight fra 2026-11-15, samt-bu-pilot-10 fra 2026-12-01), Contents read/write på `samt-bu-docs`.
      **Utløper 2027-10-25.**
    - `WORKER_PAT` (klassisk, `repo`) har **ingen utløpsdato**. Den brukes av Cloudflare-workeren («Foreslå endring») og skal byttes (solution-samt-bu-docs#85).
 
